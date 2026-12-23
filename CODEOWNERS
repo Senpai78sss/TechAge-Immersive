@@ -1,7 +1,2 @@
-# All other changes require the primary team
+# This repo based off code of GregTech CEu Modern owned by
 * @GregTechCEu/gregtech-modern-devs
-
-# Specific files requiring admin approval
-CODEOWNERS @GregTechCEu/admin
-LICENSE @GregTechCEu/admin
-README.md @GregTechCEu/admin
